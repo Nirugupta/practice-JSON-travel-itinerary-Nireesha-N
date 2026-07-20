@@ -1,0 +1,42 @@
+{
+  "tripName": "Colorado Adventure",
+  "traveler": {
+    "name": "Nireesha",
+    "contact": {
+      "email": "nireesha@example.com",
+      "phone": "555-123-4567"
+    }
+  },
+  "destinations": [
+    {
+      "location": "Denver",
+      "arrivalDate": "2026-08-10",
+      "departureDate": "2026-08-13",
+      "activities": [
+        {
+          "title": "Visit Denver Botanic Gardens",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Explore Red Rocks Park & Amphitheatre",
+          "time": "02:00 PM"
+        }
+      ]
+    },
+    {
+      "location": "Estes Park (Rocky Mountain National Park)",
+      "arrivalDate": "2026-08-13",
+      "departureDate": "2026-08-16",
+      "activities": [
+        {
+          "title": "Hike Bear Lake Trail",
+          "time": "08:00 AM"
+        },
+        {
+          "title": "Drive Trail Ridge Road",
+          "time": "01:00 PM"
+        }
+      ]
+    }
+  ]
+}
